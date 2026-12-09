@@ -3,7 +3,7 @@
 **Infrastructure · Application Engineer | Open to Remote Worldwide**
 
 - Location: Seoul, Korea (UTC+9)
-- Email: [suyons@pm.me](mailto:suyons@pm.me)
+- Email: [kim@zone.kim](mailto:kim@zone.kim)
 - Blog: [suyons.github.io](https://suyons.github.io)
 - LinkedIn: [@suyons](https://www.linkedin.com/in/suyons)
 
